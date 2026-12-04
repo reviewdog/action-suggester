@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/depup.yml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-depup@v1.6.7'
+        - 'reviewdog/action-depup@v1.6.8'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'haya14busa/action-bumpr@v1.11.4'
@@ -68,9 +68,9 @@ dependencies:
         commit: 'sha1-680d0a6dedb9c170ec21b8e1eacf7a1133937743'
         owner_id: 48765237
         repo_id: 234837904
-    'reviewdog/action-depup@v1.6.7':
-        ref: 'v1.6.7'
-        commit: 'sha1-a03fa2103b273193becba8cca43a992b9173f5dc'
+    'reviewdog/action-depup@v1.6.8':
+        ref: 'v1.6.8'
+        commit: 'sha1-913d79bee393e8781552525257650430a28663e6'
         owner_id: 48765237
         repo_id: 234837904
         uses:
