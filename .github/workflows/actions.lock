@@ -15,7 +15,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'reviewdog/action-actionlint@v1.85.2'
         - 'reviewdog/action-alex@v1.20.0'
-        - 'reviewdog/action-misspell@v1.31.1'
+        - 'reviewdog/action-misspell@v1.31.2'
         - 'reviewdog/action-shellcheck@v1.36.0'
         - 'reviewdog/action-shfmt@v1.2.0'
     '.github/workflows/test.yml':
@@ -76,9 +76,9 @@ dependencies:
         uses:
             - 'peter-evans/create-pull-request@v8.1.3'
             - 'reviewdog/action-depup@v1.6.2'
-    'reviewdog/action-misspell@v1.31.1':
-        ref: 'v1.31.1'
-        commit: 'sha1-ebdfc4655a67997a255a63b9e4b71abf32c98e6b'
+    'reviewdog/action-misspell@v1.31.2':
+        ref: 'v1.31.2'
+        commit: 'sha1-e7d3587f2dc1c4648266ac00a4ab7142273e8300'
         owner_id: 48765237
         repo_id: 208637003
     'reviewdog/action-setup@d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f':
